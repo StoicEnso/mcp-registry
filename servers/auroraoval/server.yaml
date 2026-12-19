@@ -1,0 +1,16 @@
+name: auroraoval
+type: remote
+meta:
+  category: monitoring
+  tags:
+    - astronomy
+    - space-weather
+    - aurora
+    - remote
+about:
+  title: AuroraOval
+  description: Read-only live Northern Lights forecasts pairing 10 NOAA SWPC solar-wind and Kp feeds with hourly Open-Meteo and MET Norway cloud cover across 500+ viewing hubs. No API key is required.
+  icon: https://auroraoval.com/icon.svg
+remote:
+  transport_type: streamable-http
+  url: https://auroraoval.com/mcp
